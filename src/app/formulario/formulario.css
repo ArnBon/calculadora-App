@@ -1,0 +1,55 @@
+       /* Inputs de números */
+        .calc-inputs {
+            background-color: #f1f3f5;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .form-control-custom {
+            background: transparent;
+            border: none;
+            border-bottom: 2px solid #bdc3c7;
+            border-radius: 0;
+            text-align: center;
+            font-weight: bold;
+            color: #495057;
+        }
+
+        .form-control-custom:focus {
+            box-shadow: none;
+            border-bottom-color: #5c7c8c;
+        }
+
+        /* Botones estilo teclado */
+        .btn-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        .btn-calc {
+            height: 55px;
+            border-radius: 12px;
+            border: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.1s ease;
+            box-shadow: 0 4px #b0bec5;
+        }
+
+        .btn-op { background-color: #5c7c8c; color: white; } /* Operadores azules */
+        .btn-clear { background-color: #78909c; color: white; } /* Borrar */
+        .btn-equal {
+            background-color: #ff9500;
+            color: white;
+            box-shadow: 0 4px #cc7a00;
+        }
+
+        .btn-calc:active {
+            transform: translateY(3px);
+            box-shadow: 0 1px #90a4ae;
+        }

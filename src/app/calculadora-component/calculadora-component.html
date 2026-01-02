@@ -1,39 +1,10 @@
 <div class="container d-flex justify-content-center">
     <div class="calc-body">
-        <div class="calc-screen text-muted">
-            <small class="d-block" style="color: #2c3e50; font-weight: bold;">RESULTADO</small>
-            <p id="resultado">{{resultado}}</p>
-        </div>
-
+<app-resultado [resultadoHijo]="resultadoPadre" />
         <div class="calc-inputs shadow-sm">
-            <div class="row g-2">
-                <div class="col">
-                    <input 
-                           type="number"
-                           [(ngModel)] = "num1"
-                           id="n1"
-                           class="form-control form-control-custom"
-                           placeholder="N1">
-                </div>
-                <div class="col">
-                    <input 
-                           type="number"
-                           [(ngModel)] = "num2"
-                           id="n2"
-                           class="form-control form-control-custom"
-                           placeholder="N2">
-                </div>
-            </div>
+             <app-formulario (calculo)="recibirOperacion($event)"></app-formulario>
         </div>
-
         <div class="btn-grid">
-            <button class="btn-calc btn-op" (click)="ejecutar('+')">+</button>
-            <button class="btn-calc btn-op" (click)="ejecutar('-')">−</button>
-            <button class="btn-calc btn-op" (click)="ejecutar('*')">×</button>
-            <button class="btn-calc btn-op" (click)="ejecutar('/')">÷</button>
-            
-            <button class="btn-calc btn-clear" style="grid-column: span 2;" (click)="limpiar()">CLEAR</button>
-            <button class="btn-calc btn-equal" style="grid-column: span 2;" (click)="calcular()">=</button>
         </div>
     </div>
 </div>
